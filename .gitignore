@@ -1,0 +1,59 @@
+# Gradle
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Keystore files
+*.jks
+*.keystore
+!debug.keystore
+
+# Google Services
+google-services.json
+
+# Firebase
+firebase-app.json
+
+# IntelliJ
+*.iml
+
+# Mobile IDE
+*.ipr
+*.iws
+
+# OS-generated
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# APKs
+*.apk
+*.ap_
+*.aab
+
+# Files for the PS4
+.PS4
+
+# Log files
+*.log
+
+# NDK
+.obj
+/bin
+.gen
+
+# ProGuard
+proguard/
+
+# Test results
+test-results/
+
+# Kotlin
+*.kotlin_module

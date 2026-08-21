@@ -28,8 +28,7 @@ object DeviceDetector {
         // Recommend model based on RAM and device type
         val recommendedModel = when {
             ramGb < 3.0f -> "tinyllama-1.1b"
-            ramGb < 5.0f -> "phi-3-mini-3.8b"
-            else -> "phi-3-mini-3.8b"
+            else -> "cesium2-v6"
         }
         
         Log.d("DeviceDetector", "Device: $manufacturer $model, Android: $androidVersion, RAM: ${ramGb}GB")

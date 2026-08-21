@@ -29,6 +29,21 @@ enum class ModelSize(val minParams: Float, val displayName: String) {
 object ModelLibrary {
     val models = listOf(
         // ═══════════════════════════════════════════════════════════════
+        // FEATURED - MORPH-AI CESIUM2 (our own model!)
+        // ═══════════════════════════════════════════════════════════════
+
+        AIModel(
+            id = "cesium2-v6",
+            name = "MORPH-AI Cesium2 v6 ⭐",
+            category = "General",
+            sizeMb = 1650,
+            parameters = "1.5B",
+            description = "Our flagship! Reasoning, code & math specialist with dynamic MoE and multi-head CoT. Default for 3GB+ devices.",
+            modelUrl = "https://huggingface.co/ram1234598766/Cesium2/resolve/main/cesium2-v6-q8_0.gguf",
+            isRecommended = true
+        ),
+
+        // ═══════════════════════════════════════════════════════════════
         // TINY MODELS (1B - 2B) - Ultra Fast
         // ═══════════════════════════════════════════════════════════════
         
@@ -201,9 +216,7 @@ object ModelLibrary {
     fun getRecommendedModel(ramGb: Float): AIModel? {
         return when {
             ramGb < 3.0f -> models.find { it.id == "tinyllama-1.1b" }
-            ramGb < 4.0f -> models.find { it.id == "phi-2-2.7b" }
-            ramGb < 6.0f -> models.find { it.id == "phi-3-mini-3.8b" }
-            else -> models.find { it.id == "llama-3-8b-instruct" }
+            else -> models.find { it.id == "cesium2-v6" }
         }
     }
     
